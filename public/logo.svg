@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="40" height="40" fill="none">
+  <defs>
+    <linearGradient id="wizhyLogoGrad" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FB923C" />
+      <stop offset="100%" stop-color="#EA580C" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="36" height="36" rx="10" fill="url(#wizhyLogoGrad)" />
+  <path
+    d="M16 14C16 13.14 16.95 12.62 17.68 13.07L27.38 19.07C28.08 19.5 28.08 20.5 27.38 20.93L17.68 26.93C16.95 27.38 16 26.86 16 26V14Z"
+    fill="#FFFFFF"
+  />
+</svg>
